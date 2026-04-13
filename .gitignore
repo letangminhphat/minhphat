@@ -1,0 +1,36 @@
+# Build folders
+_x/
+.ipcache/
+_x.logs.link/
+build/
+
+# Vitis/HLS outputs
+*.xo
+*.xclbin
+*.xclbin.info
+*.link_summary
+*.ltx
+*.log
+
+# Binary/data
+*.bin
+*.zip
+
+# Executables
+host
+
+# Weights and generated dirs
+weights/
+weights_exact/
+u280/
+u280_2/
+u280_3/
+u280_4/
+xilinx_u280_gen3x16_xdma_1_202211_1/
+
+# Slurm logs
+slurm_*.out
+slurm_*.err
+
+# Backup/temp
+*.save
